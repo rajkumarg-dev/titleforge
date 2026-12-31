@@ -1,0 +1,18 @@
+{
+ "name": "TitleForge",
+ "short_name": "TitleForge",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#7c3aed",
+ "description": "Free creator tool: check your own video or reel title length, clarity and thumbnail text, get a simple score and truthful title variants in how-to, story, list or question style \u2014 no sign-up.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
